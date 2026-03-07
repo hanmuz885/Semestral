@@ -1,0 +1,28 @@
+{
+  "levelId": "simple_01",
+  "width": 3,
+  "height": 3,
+  "startNode": {
+    "x": 0,
+    "y": 3
+  },
+  "endNode": {
+    "x": 3,
+    "y": 0
+  },
+  "specialEdges": [],
+  "cells": [
+    {
+      "x": 0,
+      "y": 0,
+      "type": "SQUARE",
+      "color": "WHITE"
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "type": "SQUARE",
+      "color": "ORANGE"
+    }
+  ]
+}
