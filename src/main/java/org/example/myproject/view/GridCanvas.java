@@ -2,7 +2,6 @@ package org.example.myproject.view;
 
 import javafx.scene.canvas.Canvas;
 import javafx.scene.canvas.GraphicsContext;
-import javafx.scene.paint.Color;
 import org.example.myproject.model.*;
 
 import java.util.List;
